@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - DrivingSchool</title>
+</head>
+<body>
+    <div>
+        <a asp-controller="Courses" asp-action="Index">Home</a> |
+        <a asp-controller="Account" asp-action="Login">Login</a> |
+        <a asp-controller="Account" asp-action="Register">Register</a>
+    </div>
+    <div>
+        @RenderBody()
+    </div>
+</body>
+</html>

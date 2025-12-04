@@ -1,0 +1,14 @@
+@model DrivingSchool.API.Models.Course
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<h1>@Model.Title</h1>
+<p>@Model.Description</p>
+<p>Price: @Model.Price.ToString("C")</p>
+
+<form asp-controller="Bookings" asp-action="Create" method="get">
+    <input type="hidden" name="courseId" value="@Model.Id" />
+    <button type="submit">Book Now</button>
+</form>

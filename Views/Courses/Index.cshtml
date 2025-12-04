@@ -1,0 +1,14 @@
+@model IEnumerable<DrivingSchool.API.Models.Course>
+
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<h1>Courses</h1>
+<ul>
+@foreach(var c in Model) {
+    <li>
+        <a asp-controller="Courses" asp-action="Details" asp-route-id="@c.Id">@c.Title</a> - @c.Price.ToString("C")
+    </li>
+}
+</ul>

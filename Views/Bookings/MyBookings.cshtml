@@ -1,0 +1,19 @@
+@model IEnumerable<DrivingSchool.API.Models.Booking>
+
+<h1>My Bookings</h1>
+
+<table>
+<thead>
+<tr><th>Course</th><th>Amount</th><th>Paid</th><th>Booked At</th></tr>
+</thead>
+<tbody>
+@foreach(var b in Model) {
+<tr>
+    <td>@b.Course?.Title</td>
+    <td>@b.Amount.ToString("C")</td>
+    <td>@(b.Paid ? "Yes" : "No")</td>
+    <td>@b.BookedAt.ToLocalTime()</td>
+</tr>
+}
+</tbody>
+</table>

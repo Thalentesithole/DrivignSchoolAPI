@@ -1,0 +1,10 @@
+@model DrivingSchool.API.ViewModels.CreateBookingViewModel
+
+<h1>Book: @Model.CourseTitle</h1>
+
+<form asp-action="Create" method="post">
+    <input type="hidden" asp-for="CourseId" />
+    <input type="hidden" asp-for="Amount" />
+    <p>Amount: @Model.Amount.ToString("C")</p>
+    <button type="submit">Confirm and Pay</button>
+</form>
