@@ -12,7 +12,7 @@ This scaffold includes:
    `dotnet ef migrations add InitialCreate`
    `dotnet ef database update`
    `dotnet run`
-   `https://localhost:5001/`
+   `https://localhost:5000/swagger`
 
 ## Using the API from React (Vite)
 - Register: POST `/api/auth/register` JSON `{ fullName, email, password }`
